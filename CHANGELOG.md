@@ -3,6 +3,14 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.5.0] — 2026-11-29
+
+### Thêm
+- Kho Báu — **Bàn tay vàng (game PC, thử nghiệm, mặc định tắt)**: lúc giành hòm, bấm bằng LastZHook.dll (của Zomobots) nạp vào game đang chạy, nhanh hơn nhiều so với giới hạn ~7 cú/giây của cách bấm cũ. Chọn cách bấm TAP (nhấn/nhả liền) hoặc CLICK (giữ như Zomobots), nhịp bấm và thời gian giữ mỗi cú, gom chung trong mục Bàn tay vàng ở tab Kho Báu. Game nhận tối đa một cú mỗi khung hình. Không sửa file nào của game; chỉ bật lúc giành hòm, lỗi thì tự bấm cách cũ; từ lượt kho báu thứ hai không còn báo nhầm "không thấy pipe" rồi bấm cách cũ; DLL được chép ra `%LOCALAPPDATA%\AutoLastZ\hook` rồi mới nạp, nên cài bản mới khi game đang mở không còn lỗi "DeleteFile failed; code 5" ở msvcp140.dll. LDPlayer không dùng được. Lưu ý: chống gian lận của game có thể phát hiện DLL lạ.
+
+### Đổi
+- Kho Báu: bỏ kiểu bấm "Muộn mà dày" — chỉ còn bấm liên tục từ lúc còn N giây (config cũ đang chọn kiểu này tự đổi về).
+
 ## [3.4.1] — 2026-11-27
 
 ### Sửa
