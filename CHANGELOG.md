@@ -3,6 +3,11 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.6.0] — 2026-11-29
+
+### Thêm
+- Kho Báu — **Tiếp viện tăng tốc chạy được trên game PC** (trước chỉ LDPlayer): thu nhỏ / phóng to bằng lăn chuột, kéo bản đồ bằng chuột, kéo ảnh xe từ nhà đồng minh vào máy bay; không thấy vòng chọn thì bấm chuột phải để huỷ kéo (không để xe đóng trại giữa đường). Bước thả xe vào máy bay trên PC mới thử với nhà đồng minh, chưa thử trên kho báu thật — không thả được thì tự đào cách cũ.
+
 ## [3.5.0] — 2026-11-29
 
 ### Thêm
