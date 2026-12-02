@@ -3,6 +3,16 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.7.0] — 2026-12-02
+
+### Đổi
+- Kho Báu — canh giờ: bot bấm máy bay (có nút Kính lúp thì bấm Kính lúp) rồi **chờ đồng hồ hiện**. Khi mở đồng hồ, bot không còn bấm ra ngoài bản đồ hay bấm cạnh Kim cương nữa. Những cú bấm đó làm camera dời đi và lạc mất kho báu. Nếu cú bấm mở nhầm popup khác thì bot đóng bằng ESC.
+- Đã thấy đồng hồ (và còn hơn khoảng 15 giây trước lúc bấm) thì bot **phóng to hết cỡ quanh máy bay**: game PC lăn chuột ngay tại máy bay, LDPlayer xoè 2 ngón. Sau đó bot chỉ đọc giờ. Lúc giành hòm, bot bấm giữa thân máy bay to. Bấm xong thì thu nhỏ lại như cũ. Nếu phóng to làm mất đồng hồ, bot thu nhỏ lại và kho báu đó canh giờ ở mức thường. Tắt được bằng `khobau.zoom_clock = false` trong config. Chưa thử trên kho báu thật: lần đầu bot lưu ảnh `khobau_zoomed`.
+
+### Sửa
+- Kho Báu (game PC): tiếp viện hỏng thì không quay lại được máy bay nên bỏ luôn bước đào, kho báu bị lỡ. Giờ khi tiếp viện hỏng, bot về bản đồ thế giới. Nếu không thấy máy bay, bot bấm thẻ máy bay trong chat để quay lại, rồi mở popup và đào cách cũ. Kho báu đó không thử tiếp viện lại trong 10 phút (trước đây thử lại tới 3 lần, mỗi lần mất khoảng 1 phút).
+- Bấm trượt nhà đồng minh làm game phóng thẳng vào bản đồ: bot không bấm ESC nữa. Trước đây ESC lúc này làm game hiện hộp "Thoát trò chơi?". Nếu hộp này vẫn hiện, bot tự bấm Hủy.
+
 ## [3.6.0] — 2026-11-29
 
 ### Thêm
