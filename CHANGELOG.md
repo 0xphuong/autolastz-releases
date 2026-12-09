@@ -3,6 +3,11 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.8.0] — 2026-12-08
+
+### Thêm
+- Kho Báu — **đọc thông tin máy bay qua mạng**: khi camera nhìn tới máy bay kho báu (vd. sau khi bot bấm thẻ máy bay trong chat), app đọc từ gói tin game loại rương (Tài nguyên / Tăng tốc / Kim cương / Mỏ lết vàng / Vivian / Huy hiệu) và hạng, chủ máy bay + liên minh, toạ độ, server, giờ máy bay xuất hiện, số người đã đào, ghi vào log và báo Telegram / Zalo. Chỉ đọc bản sao gói tin (WinDivert chế độ SNIFF), không gửi hay sửa gói nào, không tự quét bản đồ — nên không biết sớm hơn thẻ chat. **Cần chạy AutoLastZ bằng quyền Administrator** (chuột phải → Run as administrator); không có quyền thì log ghi lý do và các việc khác chạy bình thường. Cấu hình `khobau.netwatch` trong config (chưa có trên app): `notify_chests` chỉ báo loại chọn, `max_age_min` (30) bỏ qua máy bay cũ.
+
 ## [3.7.0] — 2026-12-02
 
 ### Đổi
