@@ -3,6 +3,15 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.8.1] — 2026-12-10
+
+### Sửa
+- Kho Báu — bấm máy bay xong mà **chưa có đồng hồ** (xe đào chưa tới): trước đây sau 25 giây bot bỏ về tìm lại từ đầu, kho báu xa thì đi lạc rồi mất luôn. Giờ bot **đứng ở máy bay chờ đồng hồ** tối đa 5 phút (`khobau.wait_clock_sec`), không bấm chỗ khác, chỉ khoảng 10 giây bấm lại máy bay (hoặc Kính lúp) một lần xem đồng hồ ra chưa.
+- Lạc khỏi máy bay (lúc chờ, hoặc mất đồng hồ rồi không thấy máy bay): bot **quay lại đúng toạ độ X:Y của kho báu** (đọc qua mạng, cần chạy quyền Administrator) bằng ô # / X / Y trong bảng 🔍; không biết toạ độ hoặc nhảy không được thì đi qua thẻ máy bay trong chat như cũ. Tiếp viện hỏng cũng quay lại theo cách này.
+- Kho báu qua mạng không báo gì trên một số máy: bot chỉ nghe cổng 8930–8949, nhưng mỗi máy chủ game dùng cổng khác (vd. 8665). Giờ bot **tự dò đúng IP:cổng máy chủ mà game đang kết nối** và chỉ nghe kết nối đó; game đổi máy chủ hoặc kết nối lại thì khoảng 30 giây sau bot nghe chỗ mới (`khobau.netwatch.ports` = `auto`, vẫn ghi tay được).
+- Kho báu qua mạng **bắt đầu nghe ngay khi mở AutoLastZ**, không chờ Start. Đứng sẵn ở kho báu rồi mới bấm Start thì lúc Start bot báo bù máy bay đã thấy (trong 10 phút, chưa hết hạn).
+- Thông báo kho báu qua mạng trên **Zalo** được định dạng lại (in đậm, xuống dòng): loại rương + hạng, toạ độ `#server X Y`, chủ máy bay, giờ xuất hiện, số người đã đào. Telegram vẫn gửi chữ thường.
+
 ## [3.8.0] — 2026-12-08
 
 ### Thêm
