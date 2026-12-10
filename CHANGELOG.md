@@ -3,6 +3,17 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.9.0] — 2026-12-10
+
+### Đổi
+- Mùa Giải: 4 thẻ Khủng Long Nhanh / Khủng Long Kiếm / Zombie / Zombie Khổng Lồ gộp thành **1 thẻ "Quái mùa giải"**, bên trong chia **tab theo mùa**: **Mùa 1** (Zombie, Zombie Khổng Lồ), **Mùa 3** (Khủng Long Nhanh, Khủng Long Kiếm). Chỉ đánh quái của một mùa (tab có ● là mùa đang đánh); trong mùa bật một hoặc cả hai loại (cấp, số lần, lịch riêng từng loại như cũ). Bật quái ở mùa khác thì mùa cũ tự tắt, cài đặt vẫn giữ. Config cũ tự chuyển: đang bật loại nào thì giữ mùa đó (bật cả hai thì giữ Mùa 3).
+
+### Thêm
+- Quái mùa giải — **Mùa 4**: **Người Sói** (Công, đánh một mình, 8 thể lực) và **Succubus** (Tổ Đội, 16 thể lực). Đo trên game PC; LDPlayer chưa thử.
+
+### Sửa
+- Thông báo kho báu qua mạng trên Zalo: bỏ dạng danh sách (bị thụt vào, dòng cách xa), giờ mỗi ý một dòng.
+
 ## [3.8.1] — 2026-12-10
 
 ### Sửa
