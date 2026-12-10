@@ -3,6 +3,11 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.9.1] — 2026-12-10
+
+### Sửa
+- **Cập nhật bị cài dở** trên máy chạy AutoLastZ bằng quyền Administrator: driver đọc gói tin (WinDivert, có từ 3.8.0) đang chạy nên bộ cài không ghi đè được file của nó và dừng giữa chừng mà không báo — phần còn lại (mẫu ảnh, pipeline…) vẫn là bản cũ. Hậu quả ở 3.9.0: Người Sói / Succubus không nhận ra ("không thấy ô … trong bảng 🔍"). Bộ cài giờ bỏ qua file driver đã có, cài 3.9.1 là đủ file.
+
 ## [3.9.0] — 2026-12-10
 
 ### Đổi
