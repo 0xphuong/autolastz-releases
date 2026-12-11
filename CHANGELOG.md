@@ -3,6 +3,32 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.11.0] — 2026-12-11
+
+### Thêm
+- **Farm** (thẻ *Đào tài nguyên*, chỉ game PC): bật lên thì bot chỉ đi đào (kèm chữa trị, hỗ trợ liên minh, nhận thưởng chiến đấu), không săn Kho Báu. Mọi xe đã đi đào thì **tắt game**, mở lại đúng lúc xe đầu tiên về thành + 5 phút (chỉnh được), rồi gửi xe đi tiếp. Giờ xe về đọc qua mạng: giờ tới mỏ + giờ đào xong + đường về (thử trên dữ liệu ngày 10–11/12: lệch 2–13 giây); không có mạng thì đọc đồng hồ dưới ảnh xe. Xe còn đang chạy tới mỏ, hoặc xe về trong vòng 10 phút, thì ở lại trong game chờ; tối đa 8 tiếng thì mở lại kiểm tra. Báo Telegram / Zalo mỗi lần tắt game.
+- **Đi tới kho báu bằng toạ độ X:Y** (bảng 🔍: # server / X / Y, đo trên game PC — khoảng 11 giây, tới đúng ô). Dùng khi chuyển sang kho báu khác, đi kho báu kế tiếp sau khi giành hòm và quay lại khi lạc; máy chủ gửi đúng kho báu đó mới tính là đã tới, không được thì dùng thẻ máy bay trong chat như cũ.
+- **Phát hiện sớm bằng toạ độ:** đồng minh kéo xe tới một toạ độ lạ thì bot nhảy thẳng tới đó xem có kho báu không (trước: mở chat đoán thẻ mới nhất).
+
+### Sửa
+- Nhảy toạ độ: game khựng làm bảng 🔍 mở chậm (> 4 giây) thì chờ thêm thay vì bỏ cuộc; cú bấm 🔍 bị nuốt thì bấm lại; hỏng thì tự đóng bảng 🔍 (11/12 13:12 bảng 🔍 nằm che màn hình 70 giây, đúng lúc có kho báu ở toạ độ bot định nhảy tới).
+
+## [3.10.0] — 2026-12-11
+
+### Thêm
+- **Kho Báu dùng dữ liệu mạng làm chính, màn hình làm dự phòng** (cần chạy AutoLastZ bằng quyền Administrator, chỉ đọc gói tin — không gửi gì):
+  - **Giờ nổ chính xác:** máy chủ gửi số xe đang đào và tiến độ mỗi khi có xe tới / rời — bot tính được lúc rương nổ (khớp thực tế trong khoảng 0,01–0,1 giây). Không còn mở đồng hồ, đọc OCR hay đoán giờ.
+  - **Giành hòm:** bấm từ 2 giây trước giờ nổ, dừng ngay khi máy chủ báo giành được hoặc hết hòm, muộn nhất 3 giây sau giờ nổ. Màn Kho Báu ẩn ô "Bắt đầu bấm khi còn / Bấm thêm sau khi hết giờ" khi đang dùng giờ qua mạng.
+  - **Kết quả thắng / thua** lấy từ phản hồi của máy chủ — không cần mở chat đọc popup Chi Tiết.
+  - **Phase B:** xác nhận đội của mình đã xuất phát tới đúng kho báu.
+  - **Nhiều kho báu cùng lúc:** mỗi kho báu một thông báo (đánh số "Kho báu 1/2", có loại, toạ độ, chủ, giờ nổ). Bot đi kho báu nổ trước, xong thì sang kho báu tiếp theo; hai kho báu nổ cách nhau dưới 20 giây (không kịp chuyển) thì giành cái **rank cao hơn** (Kim cương = Mỏ lết vàng = Huy hiệu > Vivian > Tài nguyên = Tăng tốc), bằng rank thì cái nổ trước.
+  - **Báo giờ nổ** qua Telegram / Zalo khi còn ≤ 3 phút.
+  - **Phát hiện sớm:** đồng minh kéo xe tới một toạ độ lạ thì bot mở chat xem có thẻ máy bay mới (ghim chat có thể đã bị tin khác che).
+  - Không báo máy bay đã nổ rương và kho báu của liên minh khác.
+
+### Sửa
+- Thông báo kho báu qua mạng ghi "Đã đào: n người" sai (đó là danh sách người đã giành hòm) — nay là số xe đang đào.
+
 ## [3.9.1] — 2026-12-10
 
 ### Sửa
