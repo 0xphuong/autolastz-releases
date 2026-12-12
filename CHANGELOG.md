@@ -3,6 +3,38 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.13.0] — 2026-12-12
+
+### Thêm
+- **Nhiệm vụ treo thưởng qua mạng** (game PC, khi đọc được gói tin game): bot thu nhỏ bản đồ tới mức máy chủ gửi vùng
+  rộng nhất (70 × 140 ô), quét hết server theo 8 dải ngang (~12–15 phút thay vì ~2 giờ quét từng màn), lấy danh sách
+  mọi treo thưởng đã xong (chỉ loại này cướp được), xếp hạng theo cài đặt rồi nhảy toạ độ thẳng tới cái tốt nhất. Màu đọc
+  từ mã nhiệm vụ (xanh / tím / cam / cam có sao). **Treo thưởng cam giờ tìm được** — chúng không hiện icon trên bản đồ
+  chiến lược nên cách quét màn hình cũ không bao giờ thấy. Thưởng chỉ phụ thuộc mã nhiệm vụ, nên mỗi mã chỉ mở popup
+  một lần để học (lưu `bounty_codes.json`), lần sau lọc ngay trên danh sách. Có kho báu thì bỏ dở, lượt sau quét tiếp.
+  LDPlayer / không có dữ liệu mạng → cách quét màn hình cũ.
+- Treo thưởng: nhận ra *Rương bạc* (ô nền xanh) — trước báo "Ô lạ".
+
+### Sửa
+- Treo thưởng: số một chữ số trong ô thưởng hay đọc sai (rương **9** ra 5 / 6; **4** không đọc được, sổ tím 4 trên nền
+  tím nhạt) — giờ đọc đúng.
+
+## [3.12.0] — 2026-12-11
+
+### Thêm
+- Kho Báu (chế độ *Đào + giành hòm*, game PC): **tiếp viện qua mạng**. Biết toạ độ X:Y kho báu rồi thì bot bấm Trụ Sở →
+  Thế Giới (nhận ra nhà mình qua tâm camera máy chủ gửi), thu nhỏ ra bản đồ chiến lược để máy chủ gửi toạ độ cả cụm
+  liên minh, chọn nhà đồng minh gần kho báu nhất (đúng tới từng ô), nhảy toạ độ tới đó → *Tiếp viện* → *Hành Quân*; máy
+  chủ xác nhận xe đã đi thì nhảy ngay về toạ độ kho báu, chờ máy chủ báo xe đã tới nhà đồng minh rồi kéo xe vào máy bay.
+  Chỉ tiếp viện khi nhà đồng minh gần kho báu hơn nhà mình ít nhất 15 ô — chênh ít thì không bù được thời gian thao tác,
+  đào thẳng như cũ. Thử trên game với mỏ thay kho báu: Trạm Điện cách nhà 55 ô, qua nhà đồng minh cách 31 ô → xe tới sau
+  ~136 s (đi thẳng ~167 s). Không có dữ liệu mạng → cách cũ.
+
+### Sửa
+- Kho Báu (game PC): phóng to máy bay lúc canh giờ không còn bỏ cuộc sau một nấc lăn bị nuốt (11/12 19:46: app vừa mở
+  lại, game vừa được đưa lên trước, "lăn chuột không phóng to được" → cả lượt canh ở mức thường). Nấc đầu không ăn thì
+  lăn thêm; hỏng thì thử lại tối đa 3 lần, cách 8 s.
+
 ## [3.11.0] — 2026-12-11
 
 ### Thêm
