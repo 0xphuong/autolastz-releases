@@ -3,6 +3,25 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.15.0] — 2026-12-14
+
+### Thêm
+- **Nhiệm vụ hằng ngày** (thẻ mới, nhóm riêng): gom **BOSS Cuồng Bạo** (trước ở nhóm Sự kiện) và **Nhiệm vụ Radar**
+  (trước là thẻ riêng); mỗi việc bên trong có công tắc riêng. Ai đang bật BOSS hoặc Radar thì thẻ mới tự bật sau khi
+  cập nhật.
+- BOSS Cuồng Bạo theo đúng luật nhiệm vụ ngày: chỉ dùng **xe 1**, công **4 lượt** mỗi ngày Tận Thế là xong — đủ thì
+  nghỉ, sang ngày mới (9h sáng giờ máy) mới làm tiếp; còn thiếu lượt thì 30 giây sau công tiếp. Bỏ chế độ chạy theo lịch,
+  bỏ ô chọn xe, bỏ ô giữ lại thể lực (vẫn cần đủ 10 thể lực mỗi lượt và mức sàn chung ở Cài đặt).
+
+### Sửa
+- **Đào tài nguyên: xe đang đào mà không hiện đồng hồ bị coi là rảnh** → cứ 10 phút bot lại đi tìm mỏ (máy .29: chỉ đào
+  Kim cương, mỗi lượt quét gần 10 phút) dù 2 xe được dùng đều đang đào. Nay xe có huy hiệu hoạt động xanh lá (cuốc…) ở
+  góc ảnh cũng tính là bận (BOSS, tổ đội… dùng chung cách đọc này).
+- BOSS Cuồng Bạo: tìm tab theo chữ "BOSS Cuồng Bạo" thay vì hình boss — mùa mới (chó ba đầu) đổi hình là bot không
+  thấy tab nữa. Ảnh mẫu từng mùa vẫn giữ làm cách thứ hai (thêm mẫu mùa này).
+- BOSS Cuồng Bạo: giờ boss mở tính bằng giờ máy − 9 tiếng (0 / 6 / 12 / 18h giờ Tận Thế = 3 / 9 / 15 / 21h giờ máy),
+  không còn đọc đồng hồ trong game bằng OCR (hay đọc sai nên phải mở trang thử lại mỗi 2 giờ).
+
 ## [3.14.0] — 2026-12-13
 
 ### Thêm
