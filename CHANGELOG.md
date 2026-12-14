@@ -3,6 +3,29 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.14.0] — 2026-12-13
+
+### Thêm
+- **Quà hằng ngày** (thẻ mới trong nhóm Sự kiện, mặc định tắt): cứ mỗi N phút (mặc định 120) bot lần lượt mở các bảng
+  và chỉ bấm nút nhận miễn phí, xong thì về bản đồ. Kho Báu vẫn ưu tiên số 1 — có máy bay là bỏ dở. Từng mục bật / tắt
+  riêng:
+  - **Nhiệm vụ**: Nhận nhanh + nút Nhận xanh ở Nhiệm vụ ngày và Nhiệm vụ chính (kèm rương mốc điểm).
+  - **Thư**: Nhận tất cả ở mọi tab có chấm đỏ.
+  - **VIP**: quà miễn phí mỗi ngày, điểm Đặc Quyền đăng nhập, ô "Miễn phí" trong Shop VIP (Đặc Quyền, Giờ Vàng). Bấm ô
+    shop là mua ngay nên bot chỉ bấm ô có chữ "Miễn phí"; không bấm nút làm mới shop.
+  - **Thưởng chiến đấu**: vé cạnh nút 🔍 → Nhận nhanh.
+  - **Sự kiện**: Sự Kiện Nổi Bật và Sự Kiện — tab có số đỏ → nút Nhận / Nhận nhanh màu xanh (nút xám bỏ qua). Lượt quay
+    miễn phí chưa làm.
+  - **Quà Liên Minh**: Nhận nhanh tab Thường, Nhận từng cái tab Hiếm (không đụng nút xoá).
+  - **Thám Hiểm** (hòm cạnh Trụ Sở): đọc giờ treo máy, đủ số giờ cài đặt (mặc định 6, tối đa 8) mới Thu nhận; không bấm
+    Thăm Dò Nhanh.
+
+### Sửa
+- **Kho Báu qua mạng không còn tự chuyển sang canh đồng hồ màn hình**: máy chủ chỉ gửi lại kho báu khi có xe tới đào
+  hoặc camera đổi chỗ, nên kho báu xa / chưa có xe thì tới Phase C đã quá 20 giây không có gói tin mới → bot bỏ kiểu
+  mạng, canh đồng hồ màn hình (thông báo kiểu cũ "Kho Báu còn …") và thua (14/12 11:12). Nay Phase C dùng lại kho báu
+  Phase B đã khớp qua mạng; chưa có gói tin nào thì vẫn chờ ở kiểu mạng (tối đa 5 phút) khi bộ đọc mạng còn chạy.
+
 ## [3.13.0] — 2026-12-12
 
 ### Thêm
