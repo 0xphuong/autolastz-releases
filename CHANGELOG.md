@@ -3,6 +3,13 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.15.1] — 2026-12-14
+
+### Sửa
+- **AutoLastZ luôn chạy bằng quyền Administrator**: mở app (kể cả khi bộ cài tự mở lại sau cập nhật) là Windows hỏi
+  UAC một lần. Trước đây sau khi cập nhật app mở lại bằng quyền thường → Kho Báu qua mạng tự tắt ("cần chạy AutoLastZ
+  bằng quyền Administrator"), bot canh đồng hồ màn hình mà người dùng không để ý (14/12 máy build).
+
 ## [3.15.0] — 2026-12-14
 
 ### Thêm
