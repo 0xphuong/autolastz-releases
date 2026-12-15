@@ -3,6 +3,15 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.16.0] — 2026-12-15
+
+### Thêm
+- **Cảm ơn bằng icon sau khi giành hòm**: Kho Báu → *Khi giành được hòm* → chọn *Tin nhắn* hoặc *Icon*. Với Icon,
+  chọn một hoặc nhiều icon trong 10 icon của tab ngôi sao (chat → mặt cười vàng bên phải ô nhập → ngôi sao); mỗi lần
+  gửi ngẫu nhiên một cái. Nút *Gửi thử* gửi icon luôn.
+- **BOSS Cuồng Bạo nhận thưởng nhiệm vụ**: công đủ 4 lượt trong ngày thì mở trang BOSS → hộp quà *Thưởng SK* → tab
+  *Cá Nhân* → bấm *Nhận* (một nút nhận cả 3 mốc 1/2/4 lần), mỗi ngày Tận Thế một lần.
+
 ## [3.15.1] — 2026-12-14
 
 ### Sửa
