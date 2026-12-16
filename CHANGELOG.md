@@ -3,6 +3,15 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.17.1] — 2026-12-16
+
+### Sửa
+- **Treo thưởng qua mạng vẫn không quét được (máy .29), cứ quay về Trụ Sở** — bản 3.17.0 sửa chưa hết: khi bắt đầu
+  nghe giữa chừng kết nối, một "đầu gói" giả với độ dài 2 byte (vd 21 610 byte) làm bộ đọc ngồi chờ đủ chừng ấy dữ
+  liệu, lúc ít gói tin thì chờ hàng chục giây → không thấy vị trí camera khi thu nhỏ → bỏ dải, về nhà. Giờ đầu gói chỉ
+  được nhận khi phần thân bắt đầu đúng kiểu (SFSObject hoặc zlib), sai thì bỏ ngay. Kiểm trên gói tin thật máy build:
+  trước 64 gói chỉ đọc được 3, sau sửa đọc hết. Kho báu qua mạng cũng hết "điếc" vài chục giây sau mỗi lần đổi kết nối.
+
 ## [3.17.0] — 2026-12-15
 
 ### Thêm
