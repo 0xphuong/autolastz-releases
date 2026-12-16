@@ -3,6 +3,16 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.17.2] — 2026-12-16
+
+### Sửa
+- **Treo thưởng qua mạng: thu nhỏ bản đồ chắc hơn** — lăn từng ít một (4 rồi 2 nấc) và đọc mức nhìn máy chủ báo sau
+  mỗi lần; thu quá xa (máy chủ ngừng gửi) thì lăn ngược từng nấc. Không được thì ghi vào log cả chuỗi "nấc:mức nhìn" +
+  tuổi gói vị trí camera, lưu ảnh `bounty_zoom` — để biết chắc lỗi do thu nhỏ hay do không đọc được gói.
+
+### Đổi
+- **Treo thưởng: sang ngày mới quét lại từ server đầu tiên**, dải đầu — không nối tiếp chỗ dở hôm trước.
+
 ## [3.17.1] — 2026-12-16
 
 ### Sửa
