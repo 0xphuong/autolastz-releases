@@ -3,6 +3,13 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.17.3] — 2026-12-16
+
+### Sửa
+- **Kho báu qua mạng "điếc" — bấm kho báu xong đứng chờ gói tin mãi** (máy build 16/12 09:09): sót một đoạn gói tin là
+  bộ đọc chờ tới 256 gói sau mới bỏ qua, lúc ít gói tin thì cả phút không đọc được gì. Giờ chờ đoạn thiếu tối đa
+  0,6 giây / 12 gói rồi nhảy qua, bắt lại nhịp ngay (kèm bản sửa đầu gói giả của 3.17.1).
+
 ## [3.17.2] — 2026-12-16
 
 ### Sửa
