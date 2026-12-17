@@ -3,48 +3,23 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
-## [3.17.3] — 2026-12-16
+## [3.17.4] — 2026-12-16
+
+Bản này dựng lại từ **3.16.0** (bản chạy ổn): bỏ toàn bộ thay đổi của 3.17.0–3.17.3.
+
+### Thay đổi
+- **Bàn tay vàng là cách bấm mặc định** khi giành hòm trên game PC; bỏ công tắc bật / tắt và cách bấm cũ. LDPlayer
+  vẫn bấm qua ADB như trước.
+- Kho Báu → *Giành hòm*: bỏ dòng *Giờ giành hòm* và công tắc *Quay video lúc giành hòm*. Video chỉ quay khi chạy
+  LDPlayer với chế độ phát triển (debug).
 
 ### Sửa
-- **Kho báu qua mạng "điếc" — bấm kho báu xong đứng chờ gói tin mãi** (máy build 16/12 09:09): sót một đoạn gói tin là
-  bộ đọc chờ tới 256 gói sau mới bỏ qua, lúc ít gói tin thì cả phút không đọc được gì. Giờ chờ đoạn thiếu tối đa
-  0,6 giây / 12 gói rồi nhảy qua, bắt lại nhịp ngay (kèm bản sửa đầu gói giả của 3.17.1).
-
-## [3.17.2] — 2026-12-16
-
-### Sửa
-- **Treo thưởng qua mạng: thu nhỏ bản đồ chắc hơn** — lăn từng ít một (4 rồi 2 nấc) và đọc mức nhìn máy chủ báo sau
-  mỗi lần; thu quá xa (máy chủ ngừng gửi) thì lăn ngược từng nấc. Không được thì ghi vào log cả chuỗi "nấc:mức nhìn" +
-  tuổi gói vị trí camera, lưu ảnh `bounty_zoom` — để biết chắc lỗi do thu nhỏ hay do không đọc được gói.
-
-### Đổi
-- **Treo thưởng: sang ngày mới quét lại từ server đầu tiên**, dải đầu — không nối tiếp chỗ dở hôm trước.
-
-## [3.17.1] — 2026-12-16
-
-### Sửa
-- **Treo thưởng qua mạng vẫn không quét được (máy .29), cứ quay về Trụ Sở** — bản 3.17.0 sửa chưa hết: khi bắt đầu
-  nghe giữa chừng kết nối, một "đầu gói" giả với độ dài 2 byte (vd 21 610 byte) làm bộ đọc ngồi chờ đủ chừng ấy dữ
-  liệu, lúc ít gói tin thì chờ hàng chục giây → không thấy vị trí camera khi thu nhỏ → bỏ dải, về nhà. Giờ đầu gói chỉ
-  được nhận khi phần thân bắt đầu đúng kiểu (SFSObject hoặc zlib), sai thì bỏ ngay. Kiểm trên gói tin thật máy build:
-  trước 64 gói chỉ đọc được 3, sau sửa đọc hết. Kho báu qua mạng cũng hết "điếc" vài chục giây sau mỗi lần đổi kết nối.
-
-## [3.17.0] — 2026-12-15
-
-### Thêm
-- **Quà hằng ngày → Rương Chiến Bị**: mở Sự Kiện → tab *Chiến Bị Toàn Diện*, nhận 3 rương mốc điểm (một lần bấm nhận
-  hết các rương đã đủ) và rương mốc *Huy chương hôm nay* (2 / 8 / 18) khi đủ. Rương chưa đủ / đã nhận thì không bấm;
-  bật tắt riêng trong thẻ Quà hằng ngày. Tab Sự kiện có số đỏ dẫn tới trang này cũng nhận rương thay vì tìm nút Nhận.
-
-### Sửa
-- **Báo kho báu giả**: mẫu trực thăng khớp nhầm công trình phát sáng (Gỗ Liên Minh) trên bản đồ, bot bấm vào mở popup
-  thành phố rồi vẫn gửi Telegram / Zalo "Phát hiện máy bay Kho Báu" (15/12 13:52 máy build). Giờ sau khi bấm phải thấy
-  popup Khám Phá Kho Báu (hoặc Kính lúp) mới báo và đi tiếp; không thấy thì đóng popup, không báo; chỗ đó hỏng 2 lần
-  liền thì bỏ qua 10 phút.
-- **Treo thưởng qua mạng không bao giờ quét, cứ quay về Trụ Sở** (máy .29, 15/12): sau khi nhảy sang server khác, bộ
-  đọc gói tin bắt đầu nghe giữa chừng kết nối mới; một "đầu gói" giả với độ dài khổng lồ làm nó chờ mãi, không đọc
-  được gói vị trí camera nào → "thu nhỏ không tới mức máy chủ gửi vùng rộng (viewLvl 0)" → về nhà, lặp lại. Giờ đầu gói
-  phải hợp lệ và nội dung đọc được, sai thì dò tiếp; cũng tránh kho báu qua mạng bị "điếc" sau khi đổi kết nối.
+- **Treo thưởng không tìm thấy gì mấy hôm nay**: từ ~16/12 server mã hoá các gói bản đồ (vị trí camera, treo thưởng,
+  nhà), bot không đọc được nữa nên cứ quay về Trụ Sở. Giờ bot tự nhận ra và chuyển sang **tìm trên màn hình** (bản đồ
+  chiến lược). Tiếp viện qua mạng cũng tự bỏ qua. Kho báu qua mạng vẫn chạy như cũ (gói xe đào không bị mã hoá).
+- Tìm treo thưởng trên màn hình ở game PC: mỗi lần kéo bản đồ dời ~32 ô nhưng bot chỉ dò dải giữa ~22 ô nên **bỏ sót
+  khoảng 1/3 bản đồ**. Giờ dò gần cả màn hình, mỗi bước 30 ô — không sót và quét nhanh hơn ~2 lần.
+- Sang ngày mới, treo thưởng quét lại từ server đầu tiên thay vì quét tiếp chỗ hôm trước.
 
 ## [3.16.0] — 2026-12-15
 
