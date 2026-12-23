@@ -3,6 +3,13 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.18.1] — 2026-12-23
+
+### Thay đổi
+- **Tách quét treo thưởng bằng lệnh game khỏi Bàn tay vàng.** Cướp treo thưởng có công tắc riêng **Quét bằng lệnh
+  game** (chỉ game PC, mặc định tắt); Bàn tay vàng ở Kho Báu chỉ còn giành hòm / nhảy toạ độ / tiếp viện. Bật cái nào
+  dùng cái đó, không cần bật cả hai. Tắt *Quét bằng lệnh game* thì treo thưởng tìm trên màn hình như cũ.
+
 ## [3.18.0] — 2026-12-23
 
 ### Thêm
