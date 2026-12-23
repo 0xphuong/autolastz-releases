@@ -3,6 +3,23 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.18.0] — 2026-12-23
+
+### Thêm
+- **Bàn tay vàng** (chỉ game PC, mặc định tắt) — Kho Báu → *Bàn tay vàng*: bot ra lệnh bằng chính các lệnh của game
+  thay cho bấm màn hình.
+  - **Giành hòm:** tới giờ nổ gửi thẳng lệnh nhận rương, liên tục tới khi giành được / hết hòm. **Thời gian giành hòm**
+    = lệnh đầu tới máy chủ bao lâu sau giờ nổ: 0,05–0,10 / 0,10–0,15 (mặc định) / 0,15–0,20 / 0,20–0,25 /
+    0,25–0,30 / 0,30–0,35 giây. Bot tự chỉnh giờ gửi theo kết quả mỗi lần. Log ghi mình đứng thứ mấy.
+  - **Nhảy toạ độ** tới kho báu / nhà đồng minh bằng lệnh nhảy của game (~1 giây thay cho ~11 giây gõ bảng 🔍).
+  - **Tiếp viện tăng tốc:** lấy đồng minh gần kho báu nhất từ danh sách liên minh, mở Tiếp viện bằng lệnh game, Hành
+    Quân, chờ xe đóng quân rồi đổi đích xe sang kho báu. Chưa chạy với kho báu thật.
+  - **Treo thưởng:** quét cả server (~3 phút), đọc thẳng từ game màu, đã xong chưa, còn lượt cướp không và phần thưởng
+    khi cướp — không mở popup, không đọc ảnh. Cái nào đạt cài đặt thì **cướp ngay**, đóng popup thưởng, báo Telegram /
+    Zalo, rồi quét tiếp. Lượt cướp hôm nay lấy theo game (gồm cả lượt tự cướp). Điều kiện *Rương* chỉ tính
+    **Rương NV Treo Thưởng** (không tính Rương Tài Nguyên…). Không gắn được Bàn tay vàng thì treo thưởng chạy như cũ.
+  - Không gắn được thì mọi việc chạy cách cũ.
+
 ## [3.17.4] — 2026-12-16
 
 Bản này dựng lại từ **3.16.0** (bản chạy ổn): bỏ toàn bộ thay đổi của 3.17.0–3.17.3.
