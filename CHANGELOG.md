@@ -3,6 +3,27 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.19.0] — 2026-12-24
+
+### Thêm
+- **Khởi động lại game mỗi ngày** (Cài đặt → Game, mặc định tắt): tắt mở lại game một lần mỗi ngày vào giờ đã chọn
+  (mặc định 09:00, giờ Việt Nam UTC+7), rồi bot chạy tiếp. Đang canh / giành kho báu thì đợi xong mới khởi động lại.
+  Báo Telegram / Zalo mỗi lần.
+- **Nhiệm vụ hằng ngày: Bàn tay vàng** (chỉ game PC, mặc định tắt; công tắc riêng, không liên quan Bàn tay vàng ở Kho Báu). BOSS Cuồng Bạo: lấy boss từ game và mở thẳng
+  bảng công boss — không vào trang Sự Kiện, không dò tab, camera không chạy đi. Radar: nhận thưởng, đọc danh sách nhiệm
+  vụ trong game, Đến từng nhiệm vụ và bấm đúng nút (thu thập, tổ đội boss, đánh quái, giúp đồng minh) — không dò ghim
+  trên màn hình. Chọn xe và bấm Hành Quân vẫn trên màn hình như cũ. Tắt thì chạy như trước.
+
+- **Quà hằng ngày: Bàn tay vàng** (chỉ game PC, mặc định tắt): Thư, Quà Liên Minh và Thám Hiểm nhận thẳng bằng lệnh
+  game, không mở bảng; Nhiệm vụ ngày và VIP (quà miễn phí, rương đăng nhập) cũng vậy, rồi bot vẫn mở bảng trên màn hình
+  cho phần còn lại (Nhiệm vụ chính, ô miễn phí trong Shop VIP). Thưởng chiến đấu và Sự kiện vẫn làm trên màn hình.
+- **Quà hằng ngày: Ưu đãi & Tiếp tế** — nhận quà miễn phí mỗi ngày ở *Ưu Đãi Mỗi Ngày* và *Tiếp Tế Siêu Cấp* (cửa
+  hàng). Cần bật Bàn tay vàng.
+
+### Thay đổi
+- **Nhiệm vụ treo thưởng chuyển vào thẻ Nhiệm vụ hằng ngày** (bỏ thẻ riêng). Cài đặt cũ giữ nguyên; đang cướp treo
+  thưởng thì sau khi cập nhật vẫn cướp như trước.
+
 ## [3.18.1] — 2026-12-23
 
 ### Thay đổi
