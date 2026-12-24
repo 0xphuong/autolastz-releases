@@ -3,6 +3,25 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.20.0] — 2026-12-24
+
+### Thêm
+- **Bàn tay vàng cho Chiến đấu** (công tắc mới trong thẻ *Chiến đấu*, chỉ game PC): hỗ trợ Liên Minh và vào tổ đội bằng
+  lệnh của game — không cần thấy icon bắt tay / đầu lâu, không mở bảng Chi Tiết Tổ Đội. Tổ đội: vào tổ đội cũ nhất còn
+  chỗ, chọn xe rảnh trong "Xe được dùng", Hành Quân; tổ đội phải đi xa hơn 20 phút thì bỏ qua.
+- **Bàn tay vàng cho Quái mùa giải** (công tắc mới, chỉ game PC): Zombie, Zombie Khổng Lồ (mùa 1), Người Sói,
+  Succubus (mùa 4) — tìm quái đúng cấp, Công / Tổ Đội, chọn xe rảnh và Hành Quân bằng lệnh của game. Khủng long (mùa 3)
+  vẫn bấm màn hình.
+
+### Thay đổi
+- Khi Bàn tay vàng đang bật ở bất kỳ thẻ nào, **số xe rảnh, xe nào đang bận và thể lực đọc thẳng trong game** thay cho
+  đọc chữ trên màn hình — mọi tính năng xuất quân (đào tài nguyên, BOSS, radar, tổ đội, quái…) đều dùng.
+
+### Sửa
+- Bàn tay vàng làm hỏng game (không mở được bảng 🔍, game không gửi được lệnh tới khi khởi động lại) khi thử nút trên
+  popup quái / nhiệm vụ radar.
+- BOSS Cuồng Bạo và Radar bằng lệnh game (3.19.0) không đọc được BOSS / danh sách nhiệm vụ nên luôn quay về bấm màn hình.
+
 ## [3.19.1] — 2026-12-24
 
 ### Thay đổi
