@@ -3,6 +3,20 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.21.0] — 2026-12-24
+
+### Thêm
+- **Cướp xe tải** (thẻ Chiến đấu, cần Bàn tay vàng — chỉ game PC): mỗi lượt bấm Làm mới danh sách xe tải của người khác
+  liên tục trong 1 phút, gặp xe có lực chiến dưới mức đặt (mặc định 8M) và đủ Mảnh Tướng Cam Vạn Năng (mặc định 2) thì
+  cướp ngay; xong nghỉ 3 phút để canh kho báu. Lọc server được cướp / không cướp. Trận cướp đánh bằng đội tướng, không
+  dùng xe, không tốn thể lực; đủ 4 lượt mỗi ngày thì tự nghỉ. Báo Telegram / Zalo kết quả.
+- **Bàn tay vàng cho Lì xì Liên Minh** (công tắc trong thẻ Lì xì, chỉ game PC): đọc danh sách lì xì trong game mỗi 5 giây
+  và nhận ngay bằng nút Nhận của game — không mở chat, không phải chờ ghim lì xì.
+
+### Sửa
+- Thông báo kho báu qua mạng vẫn ghi "AutoLastZ" thay cho tên nhân vật. Giờ tên được đọc ngay khi bấm Bắt đầu (với bất kỳ
+  công tắc Bàn tay vàng nào) và được lưu lại, lần sau không bật Bàn tay vàng vẫn có tên.
+
 ## [3.20.0] — 2026-12-24
 
 ### Thêm
