@@ -3,6 +3,26 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.22.1] — 2026-12-25
+
+### Sửa
+- Trò chuyện AI trò chuyện tự nhiên hơn: bỏ giới hạn "mỗi người cách nhau 2 phút" (chat riêng đáp 1 câu rồi im). Tin
+  đầu chờ khoảng 1 phút cho người ta nhắn hết rồi đáp gộp; người ta nhắn tiếp thì vẫn đáp (ở Liên Minh không cần tag
+  lại). Mỗi cuộc trò chuyện tối đa 10 phút rồi nghỉ 5 phút, hết nghỉ thì trả lời những tin chưa đáp — chỉnh được, lệch
+  ngẫu nhiên cho giống người. Tối đa mỗi giờ mặc định 40 câu. Bạn tự chat thì AI chỉ nhường ở kênh đó.
+- Tin nhắn thêm trong lúc AI đang soạn lại không còn bị mất.
+- Trò chuyện AI ở Liên Minh chỉ trả lời khi người ta gọi tên mình (tag, hoặc ghi tên / tên gọi khác); tên được so có
+  dấu — tên gọi "San" không còn khớp nhầm chữ "sẵn" (trước đó AI trả lời "chưa" cho câu hỏi người khác).
+
+### Thêm
+- Thông tin cá nhân (tên gọi, giới tính, tuổi, nơi sống, nghề, sở thích): AI không tự kể, chỉ trả lời khi có người hỏi,
+  luôn nhất quán; số điện thoại, Facebook, Zalo, ảnh thật thì luôn từ chối khéo.
+- Thẻ "Bot tự biết từ game": tên nhân vật, server, liên minh, chức, lực chiến và R5 / R4 của liên minh (đọc từ game mỗi
+  lần Bắt đầu, AI tự dùng). Tên gọi khác hiện tên bot tự nhận và gợi ý tách từ tên nhân vật (bấm để thêm); ô Tên gọi trống
+  thì lấy tên gọi khác đầu tiên.
+- Ba nhân vật có đoạn chat mẫu để AI học giọng; AI viết như người Việt chat game (chữ thường, viết tắt, theo kiểu gõ của
+  người ta), Liên Minh ngắn, chat riêng hỏi lại cho câu chuyện tiếp tục; "Trầm tính" ngắn nhưng không cộc lốc.
+
 ## [3.22.0] — 2026-12-25
 
 ### Thêm
