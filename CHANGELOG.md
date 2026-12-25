@@ -3,6 +3,22 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.22.0] — 2026-12-25
+
+### Thêm
+- **Trò chuyện AI** (thẻ mới, chỉ game PC): khi có người nhắc tới nhân vật ở chat Liên Minh (tag tên, ghi tên hoặc biệt
+  danh) hoặc nhắn chat Riêng, AI trả lời thay bạn như người chơi thật, không để lộ là AI. Đọc chat và gửi tin bằng hàm
+  chat của game (không mở chat trên màn hình). AI dùng Google Gemini (khoá miễn phí ở Google AI Studio) hoặc nhà cung
+  cấp tuỳ chỉnh theo chuẩn OpenAI (OpenRouter, Groq, DeepSeek, Ollama trên máy…); model theo thứ tự ưu tiên, hết lượt
+  thì tự chuyển model sau.
+  - Ba mẫu nhân vật: Thân thiện, Trầm tính, Lầy lội (sửa được), thông tin chung, tên gọi khác, tiếng Việt / tiếng Anh.
+  - Chờ như người đọc và gõ; không chat khi đang giành kho báu; bạn tự chat thì AI nghỉ; giới hạn số câu mỗi giờ và
+    mỗi người.
+  - Câu trả lời có dấu hiệu lộ là AI bị huỷ; lỗi gì cũng im lặng. Việc AI không tự quyết (xin đồ, hẹn đánh, dời thành,
+    lệnh R4/R5, cãi nhau) được báo Telegram / Zalo.
+  - Trí nhớ: chat gần nhất, phiên trò chuyện theo từng người, ghi chú dài hạn về từng người (xem / xoá trên giao diện).
+  - Nút *Thử AI* hỏi model với một tin mẫu, không gửi gì vào game.
+
 ## [3.21.0] — 2026-12-24
 
 ### Thêm
