@@ -3,6 +3,19 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.23.0] — 2026-12-26
+
+### Thêm
+- Chữa trị có **Bàn tay vàng** (chỉ game PC): chữa thương binh, xin Liên Minh trợ giúp và nhận lính chữa xong bằng lệnh
+  của game — không mở Bệnh Viện, không cần nhìn icon. Vẫn theo "số lính mỗi lần chữa", không bao giờ dùng kim cương.
+- Kim cương có **Bàn tay vàng** (chỉ game PC, trong thẻ Đào tài nguyên): đọc mỏ kim cương trong dữ liệu game quanh căn
+  cứ (cấp, có người đào chưa) và gửi xe tới mỏ trống gần nhất bằng lệnh của game — không lăn chuột, không quét bản đồ
+  bằng ảnh. Cấp thấp nhất chọn được 1–15.
+
+### Sửa
+- Hỗ trợ Liên Minh bằng lệnh game làm như người bấm: thấy icon bắt tay là gọi đúng hàm của icon (trước đây số liệu
+  trong game báo 0 dù icon đang hiện nên bot bỏ qua); không thấy icon thì không gửi vô ích mỗi 15 giây.
+
 ## [3.22.1] — 2026-12-25
 
 ### Sửa
