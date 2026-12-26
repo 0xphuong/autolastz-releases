@@ -3,6 +3,14 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.24.0] — 2026-12-26
+
+### Thêm
+- Xây dựng có **Bàn tay vàng** (chỉ game PC): mỗi 30 giây đọc công nhân trong game — công trình xuống mức tăng tốc miễn
+  phí (Sofia) thì hoàn thành ngay, công trình chưa xin hỗ trợ thì xin Liên Minh, có công nhân rảnh thì tăng cấp công
+  trình game gợi ý như người bấm (bảng Công Nhân → Xây dựng → Tăng Cấp), chỉ khi đủ tài nguyên. Không cần về Trụ Sở dò
+  icon / bong bóng; không bao giờ dùng kim cương. Vẫn theo "Bỏ qua công trình" và các công tắc cũ.
+
 ## [3.23.0] — 2026-12-26
 
 ### Thêm
