@@ -3,6 +3,13 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.26.1] — 2026-12-26
+
+### Sửa
+- Cướp treo thưởng (quét bằng lệnh game): báo "đã cướp đủ 5 lần hôm nay" dù hôm nay chưa cướp. Game sang ngày theo giờ
+  của game, không phải nửa đêm máy tính: sau 0 giờ bot đọc số lượt cũ của hôm trước và ghi đủ 5/5 cho cả ngày. Giờ bot
+  luôn lấy số lượt cướp của game làm chuẩn, đọc trước mỗi lượt.
+
 ## [3.26.0] — 2026-12-26
 
 ### Thêm
