@@ -3,6 +3,15 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.25.1] — 2026-12-26
+
+### Sửa
+- Chia sẻ lên nhóm: mục **Chat riêng** không còn tự đóng lại sau khoảng 1 giây.
+
+### Thêm
+- Chia sẻ lên nhóm: nút **Làm mới danh sách** đọc ngay danh sách kênh chia sẻ mới nhất từ game (không cần Start bot),
+  kèm giờ cập nhật lần cuối.
+
 ## [3.25.0] — 2026-12-26
 
 ### Thêm
