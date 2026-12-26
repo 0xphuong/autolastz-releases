@@ -3,6 +3,19 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.26.0] — 2026-12-26
+
+### Thêm
+- **TvT — đánh xe địch** (trong Chiến đấu, cần Bàn tay vàng, chỉ game PC): tìm xe địch gần nhà mình nhất (tính theo chỗ
+  nhà đang đứng, kể cả lúc viễn chinh) và gửi xe đi đánh. Chọn được số xe đi đánh (1 = chỉ xe 1, 2 = xe 1 và 2…, không
+  bao giờ dùng xe cuối cùng), khoảng cách tối đa, sức mạnh tối đa, liên minh bỏ qua. Mặc định tắt; đang có khiên Bảo Vệ
+  Chiến Tranh thì không đánh trừ khi bật "Cho phép mất khiên".
+
+### Sửa
+- Chia sẻ lên nhóm: báo "không chọn được kênh" dù đã tìm được xe — bot chọn kênh lúc cửa sổ Chia sẻ của game chưa nạp xong
+  danh sách kênh; giờ chờ nạp xong rồi mới chọn.
+- Chia sẻ xe tải: mô tả rõ hơn hai ô "Nghỉ giữa hai lượt tìm" và "Mỗi lượt tìm trong".
+
 ## [3.25.1] — 2026-12-26
 
 ### Sửa
