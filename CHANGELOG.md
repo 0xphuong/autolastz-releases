@@ -3,6 +3,15 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.25.0] — 2026-12-26
+
+### Thêm
+- **Chia sẻ lên nhóm** (thẻ mới trong nhóm Chiến đấu, chỉ game PC): tự tìm xe tải và nhiệm vụ treo thưởng đạt điều kiện
+  rồi chia sẻ vào các kênh bạn chọn — Liên Minh, nhóm chat riêng, chat riêng, kênh tiếng Việt, Thế giới — đúng như bấm
+  nút Chia sẻ của game. Danh sách kênh đọc thẳng từ game (giống danh sách game hiện khi bấm Chia sẻ). Điều kiện xe tải
+  như Cướp xe tải (lực chiến tối đa, mảnh tướng cam, server), điều kiện treo thưởng như Cướp treo thưởng (màu, phần
+  thưởng, server). Mỗi xe / nhiệm vụ chỉ chia sẻ một lần; chỉnh được số lần chia sẻ tối đa mỗi ngày cho từng loại.
+
 ## [3.24.0] — 2026-12-26
 
 ### Thêm
