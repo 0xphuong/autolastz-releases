@@ -2,13 +2,13 @@
   "schema_version": 1,
   "products": {
     "autolastz": {
-      "latest": "3.27.1",
+      "latest": "3.27.2",
       "minimum": "2.7.0",
       "released_at": "2026-12-27",
-      "download_url": "https://github.com/0xphuong/autolastz-releases/releases/download/v3.27.1/AutoLastZ-Setup-3.27.1.exe",
-      "sha256": "29550db396a9a61e1a52293c4648c3aa671631770ea458fec758d0fd1e821ac3",
-      "size": 96647487,
-      "changelog_url": "https://github.com/0xphuong/autolastz-releases/blob/main/CHANGELOG.md#3271--2026-12-27"
+      "download_url": "https://github.com/0xphuong/autolastz-releases/releases/download/v3.27.2/AutoLastZ-Setup-3.27.2.exe",
+      "sha256": "f0ec0d58c9ea216b60faf11a31f9ce13ad85b2954208627844e5f495c29c1e82",
+      "size": 96641589,
+      "changelog_url": "https://github.com/0xphuong/autolastz-releases/blob/main/CHANGELOG.md#3272--2026-12-27"
     }
   }
 }

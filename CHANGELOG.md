@@ -3,6 +3,16 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.27.2] — 2026-12-27
+
+- **Kho Báu mùa giải bằng lệnh game** (khi đã gắn Bàn tay vàng ở bất kỳ thẻ nào): đọc thẻ *Sở Trường Mùa Giải — Kho Báu*
+  trong chat Liên Minh, nhảy tới kho, bấm Công và xuất một xe rảnh bằng lệnh của game. Lượt cướp hôm nay đọc trong game,
+  đủ **2/2** thì thôi tới ngày sau; hàng đợi ghi *đủ 2/2 lượt hôm nay*. Mỗi kho báu chỉ thử một lần; thiếu thể lực thì
+  tự bổ sung nhiên liệu. Không có Frida thì chạy cách bấm màn hình như cũ.
+
+- **Sửa đếm xe bằng lệnh game:** máy có đội hình thứ 4 đã hết hạn thuê (màn hình chỉ hiện 3 xe) bị bot coi là 4 xe, rồi
+  cứ chọn xe 4 không được ("không chọn được xe 4/4"). Giờ số xe = số game cho dùng (đang đi + rảnh).
+
 ## [3.27.1] — 2026-12-27
 
 - **Sửa Trò chuyện AI tự trả lời tin cũ:** khi game nạp muộn lịch sử chat riêng (lúc mở danh sách chat), tin cũ hàng giờ
