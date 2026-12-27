@@ -3,6 +3,44 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.27.0] — 2026-12-27
+
+- **Hàng đợi việc làm lại:** việc đang chạy và đến lượt lên đầu, rồi tới việc có giờ (sớm trước, tự đếm lùi), cuối là việc
+  chờ điều kiện (lý do ghi dòng nhỏ bên dưới). Việc đã xong trong ngày (BOSS 4/4, cướp đủ lượt…) gom vào ô *Xong hôm nay*
+  cuối thẻ. Chia sẻ lên nhóm ghi rõ vì sao không làm; lúc tập trung Chiến bị Xe Độ các việc khác ghi *chờ Xe Độ đủ điểm*.
+
+- **Tự bổ sung nhiên liệu** (Cài đặt → *Tự bổ sung nhiên liệu*, mặc định bật, cần Bàn tay vàng): khi đánh quái mùa giải
+  (kể cả Chiến bị Xe Độ), BOSS hay cướp Kho Báu mùa giải mà thiếu thể lực, bot dùng vật phẩm nhiên liệu +10 / +50 có sẵn
+  trong túi cho đủ lượt đó rồi làm tiếp — lệnh *Dùng* của chính game. Không bao giờ dùng KC; hết vật phẩm thì nghỉ như cũ.
+
+- **Bàn tay vàng giữ đúng mức đã chọn:** máy chủ đẩy "gói nổ" (giờ nổ chính xác) ngay lúc hòm nổ. Mức ≥ khứ hồi (vd.
+  0,25–0,30 giây): bot không gửi gì trước gói nổ, gói về thì gửi đúng giờ nổ + mức − khứ hồi — không còn phụ thuộc
+  ước tính (27/12 09:17 ước tính sớm 359 ms nên trúng ở +0,02 giây). Mức thấp hơn: lệnh đầu bị trả "chưa nổ" thì
+  ngừng gửi, chờ gói nổ. Không thấy gói nổ tới cuối mức + 0,6 giây thì gửi liên tục như cũ.
+
+- **Phát hiện kho báu bằng Bàn tay vàng:** khi bật Bàn tay vàng của Kho Báu, bot đọc thẳng thẻ *Khám Phá Kho Báu* trong
+  chat Liên Minh của game (toạ độ, server, mã kho báu) mỗi 2 giây — không còn phụ thuộc ghim chat bị tin mới che — rồi
+  nhảy tới bằng lệnh game và vào canh như bấm máy bay. Thẻ *đã được khám phá xong* cùng kho báu = bỏ qua. Việc phụ đang
+  chạy cũng dừng ngay khi có thẻ mới. Chỉ đọc chat, không gửi gì.
+
+### Thêm
+- **Chiến bị toàn diện** (trong Nhiệm vụ hằng ngày, cần Bàn tay vàng, chỉ game PC): đọc lịch 7 ngày × 6 mốc của sự kiện
+  từ game, mốc đang chạy, điểm và các rương; chọn nhiệm vụ muốn làm.
+  - **Mở rộng quân đội** tự làm tới đủ 3 rương: chỉ dùng vật phẩm Tăng Tốc Huấn Luyện cho lính đang luyện rồi thu nhận lính
+    (không dùng loại tăng tốc chung, không KC). Chưa tự luyện lính mới — doanh trại rảnh thì báo trong log.
+  - **Cường Hóa Xe Độ** tự làm: đánh quái mùa giải theo loại + cấp đã chọn ở thẻ Quái mùa giải (dùng được cả khi thẻ đó
+    tắt, không đụng bộ đếm số lần của thẻ), đánh tới khi đủ điểm mốc. Mùa 1: Zombie 4 250–5 100 điểm / con, tổ đội Zombie
+    Khổng Lồ 8 150–10 200 điểm (Lv9–10 ≈ 15 lần cho 150 000).
+    Mỗi lúc chỉ làm một nhiệm vụ: khi mốc Xe Độ chưa đủ điểm, bot chỉ đánh quái cho nó (các việc phụ khác chờ), kho báu
+    vẫn ưu tiên số 1.
+  - **Bồi Dưỡng Tướng** tự làm: tăng cấp tướng chưa tối đa theo thứ tự màn Tướng, chỉ dùng EXP sẵn có (không vật phẩm,
+    không KC), mỗi lần một cấp rồi đọc lại điểm.
+  - Báo **HOÀN THÀNH** khi đã nhận đủ rương của mốc, **KHÔNG HOÀN THÀNH** khi hết giờ mốc mà chưa đủ (nhiệm vụ đang bật).
+    Những gì đã báo / ghi log được lưu theo ngày game (đổi lúc 9h sáng), nên Start/Stop app không báo lại.
+  - Sau khi game mở lại, lịch tuần chưa nạp không còn làm hỏng cả lượt kiểm tra (dùng lịch đã lưu).
+  - **Tự nhận rương** mốc giờ khi đạt điểm (cả nhiệm vụ làm tay) và rương **Huy chương hôm nay**; báo Telegram / Zalo khi
+    nhận được, và khi có mốc đạt mà chưa nhận được.
+
 ## [3.26.1] — 2026-12-26
 
 ### Sửa
