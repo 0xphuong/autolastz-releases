@@ -3,6 +3,12 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.27.1] — 2026-12-27
+
+- **Sửa Trò chuyện AI tự trả lời tin cũ:** khi game nạp muộn lịch sử chat riêng (lúc mở danh sách chat), tin cũ hàng giờ
+  bị coi là tin mới và AI trả lời. Giờ chỉ trả lời tin gửi trong 5 phút gần nhất; tin cũ chỉ dùng làm ngữ cảnh. Bỏ qua câu
+  tự động của game khi kết bạn (*"Tôi đã chấp nhận lời mời kết bạn…"*).
+
 ## [3.27.0] — 2026-12-27
 
 - **Hàng đợi việc làm lại:** việc đang chạy và đến lượt lên đầu, rồi tới việc có giờ (sớm trước, tự đếm lùi), cuối là việc
