@@ -3,6 +3,22 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.28.0] — 2026-12-28
+
+### Thay đổi
+- Màn Tính năng xếp lại theo mục đích: Kho báu · Việc hằng ngày · Cướp & chia sẻ · Đánh quái & chiến đấu · Phát triển · Trò chuyện AI. Mỗi thẻ một việc: thẻ *Chiến đấu* tách thành Hỗ trợ Liên Minh, Chủ động tổ đội, Cướp xe tải, TvT; thẻ *Nhiệm vụ hằng ngày* tách thành Chiến bị toàn diện, BOSS Cuồng Bạo, Nhiệm vụ Radar, Cướp treo thưởng. Thẻ gọn hơn (mô tả một dòng); bật thẻ là tự bật các công tắc chung nó cần. Bàn tay vàng dùng chung hiện ở đầu mỗi thẻ cần nó.
+- Chia sẻ lên nhóm chỉ chạy sau khi cướp xe tải (đủ lượt của game) và cướp treo thưởng (đủ lần trong ngày) đã xong; hàng đợi ghi rõ đang chờ gì.
+
+### Thêm
+- Màn khoá license: mở app mà chưa có license còn hiệu lực (chưa kích hoạt, hết hạn, bị khoá) thì chỉ hiện ô nhập license key — không xem được Tổng quan, Tính năng, Nhật ký, Cài đặt cho tới khi kích hoạt xong.
+- Tổng quan: thẻ **Hôm nay** — tiến độ huy chương Chiến bị toàn diện (mốc 18 = đủ 3 rương), cướp xe tải, cướp treo thưởng, Kho Báu mùa giải, BOSS, chia sẻ; bấm một dòng để mở thẻ đó.
+- Ô Thể lực ghi nhiên liệu còn trong túi (đọc từ game mỗi 5 phút).
+- Hàng đợi: dòng thiếu cài đặt (chưa chọn kênh, chưa nhập server, cần Bàn tay vàng…) tô đỏ với nhãn *cần chỉnh*; bấm dòng nào cũng mở thẻ của việc đó.
+- Ô số liệu phiên này: Kho báu thắng/thua, Cướp (xe · treo thưởng · mùa giải), Tổ đội, Đào (+ lì xì, quà).
+
+### Sửa
+- Kho báu của liên minh khác không còn được báo Telegram / Zalo và không được đưa vào danh sách giành (vd 28/12 báo cả máy bay của [korw] và định đi giành nó trước): lúc Start bot đọc tên viết tắt liên minh của mình trong game (lệnh game) và lọc theo đó khi mạng chưa biết id liên minh.
+
 ## [3.27.2] — 2026-12-27
 
 - **Kho Báu mùa giải bằng lệnh game** (khi đã gắn Bàn tay vàng ở bất kỳ thẻ nào): đọc thẻ *Sở Trường Mùa Giải — Kho Báu*
