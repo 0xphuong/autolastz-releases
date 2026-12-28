@@ -3,6 +3,17 @@
 Bản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở
 [Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.
 
+## [3.29.0] — 2026-12-28
+
+### Thay đổi
+- Cài đặt chia thành các tab: Game · Xe & thể lực · Thông báo · License · Nâng cao. Tab License có chấm đỏ khi license có vấn đề hoặc có bản cập nhật.
+- Chữ trên giao diện gọn hơn: mỗi mục một câu ngắn, phần giải thích chi tiết bấm nút ⓘ để xem. Bỏ chữ "Chỉ game PC" và các chuỗi bước kiểu "bấm … → … →"; viết đồng bộ đơn vị (giây / phút).
+- Trang chi tiết từng tính năng: tên và công tắc luôn cùng một hàng, ngay dưới là trạng thái lúc bot chạy (như trên thẻ, vd "sau 0:40 · chờ xe 2/3"). Các nút chọn nhiều lựa chọn xuống hàng riêng, rộng hết khung (hết bị cắt chữ / vỡ dòng ở cửa sổ hẹp). Thêm nhiều mục chữ dài được rút gọn, chi tiết sau ⓘ.
+- Trò chuyện AI chia tab: Trả lời · Nhân vật · Cá nhân · AI · Nhịp & giới hạn · Trí nhớ. Tab AI có chấm đỏ khi chưa điền khoá API / địa chỉ.
+
+### Bỏ
+- Bỏ hẳn hỗ trợ LDPlayer (điều khiển game Android qua ADB): không còn dò máy LDPlayer trong danh sách cửa sổ, không còn mục LDPlayer / ADB trong Cài đặt → Game, không còn tự mở lại LDPlayer. Chỉ chạy game PC. Cấu hình `adb` cũ bị bỏ qua.
+
 ## [3.28.0] — 2026-12-28
 
 ### Thay đổi
