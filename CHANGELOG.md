@@ -3,6 +3,17 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.30.0] — 2026-12-29
+
+### Added
+- **Zombie Công Thành** (zombie siege — new card in *Đánh quái & chiến đấu*, needs *Bàn tay vàng* / game commands): the bot reads the siege start time from the game (the time chosen by R4). 5 minutes before it (adjustable) it recalls every squad that is out — gathering, reinforcing, in a rally, camped — so they defend the base. Until the siege ends, every job that sends squads out (gathering, season monsters, rallies, Bạo Quân, BOSS, radar, season treasure, TvT) pauses; Kho Báu only claims the chest and does not send a squad to dig. Telegram / Zalo alert when the recall starts.
+- **Restart the game when it gets heavy** (*Cài đặt → Game*, on by default, limit 5 GB): the game leaks memory over long sessions (Windows flagged Survival.exe) and now and then hangs or stops loading content. When the game's memory goes over the limit, the bot restarts the game while idle (no treasure pending). Game memory is written to the log every 10 minutes.
+- **Bạo Quân Zombie — a role per squad**: for each squad choose *Tạo tổ đội* (create a rally), *Vào tổ đội* (join a rally) or *Không dùng* (unused) — e.g. squad 1 only creates rallies and the others join allies' rallies. A creating squad: tap the skull → Tổ Đội, then that exact squad is picked; a joining squad joins an ally's boss rally that still has room. The job queue shows when the boss opens. With no roles set it works as before.
+
+### Fixed
+- *Bàn tay vàng* stopped working for a whole night: at some point the game swapped its internal Lua state and every game command timed out ("game không gọi lua_pcall") until morning — no chest claimed (0 commands sent), no Chiến bị, radar or lì xì via game commands. Now, after 3 timeouts in a row, the bot re-attaches to the game by itself.
+- *Bàn tay vàng* (wait-for-burst tiers): no more fixed 0.6 s wait. When allies pull squads out and back in, the chest can burst seconds later than estimated — the bot used to give up waiting and send early (16:08: claimed at +0.17 s instead of the 0.25–0.30 tier). Now the bot waits until the burst packet arrives, and only streams commands when the network has been silent for over 1 second (a real disconnect).
+
 ## [3.29.0] — 2026-12-28
 
 ### Thay đổi
