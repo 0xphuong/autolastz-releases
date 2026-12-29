@@ -3,6 +3,24 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.31.0] — 2026-12-29
+
+### Added
+- *Bàn tay vàng*: a separate claim-time tier for chosen treasure kinds (*Săn Kho Báu → Mức riêng theo loại kho báu*). The tier in *Thời gian giành hòm* stays the default; pick a second tier and the kinds it applies to — e.g. default 0.20–0.25 s, and 0.25–0.30 s for Resource (Tài nguyên) and Speed-up (Tăng tốc) treasures. The log says when a treasure uses the separate tier.
+- **Trinh sát** (scout — new card in *Cướp & chia sẻ*, needs *Bàn tay vàng* of *Chiến đấu*): the bot searches the **whole map** (nearest to your base first) and sends the game's own scout (the scout slots, not your squads) to bases that match: **no shield**, not your alliance, not in the excluded list, HQ level in a range, not scouted in the last N hours. Up to 3 bases per round (adjustable), each scouted exactly once, then a 10-minute rest (adjustable). The excluded-alliance list is picked from the server's top 100 alliances by power (read from the in-game leaderboard, with name and power, searchable) or typed by hand. Scout reports are read from the game's mail: food, wood, electricity, Z coins, soldiers — shown in the card and sent to Telegram / Zalo (optionally only when the total is above a threshold).
+
+### Changed
+- Detail pages show more of what happened and hide rarely-touched settings:
+  - **Săn Kho Báu**: a 7-day history table (time, won / lost, how long after the burst the first command was accepted, rank, treasure kind, method). With *Bàn tay vàng* on, its card moves to the top and the tap-spam card is dimmed (only used if the game command fails); tap rate / hold / jitter sit under a collapsed *Nâng cao*.
+  - **Cướp xe tải**: "Today x/4 · last: won HH:MM · name #server" at the top.
+  - **Cướp treo thưởng**: today's count at the top; colour + reward condition first; scan timing under *Nâng cao*.
+  - **Đào tài nguyên**: pick the squads by tapping a squad column instead of a number; the Kim cương section collapses when diamonds are not picked or not licensed.
+  - **Quái mùa giải**: each schedule slot (and the plain count) shows the estimated fuel; red when it exceeds max fuel.
+  - **Quà hằng ngày**: the eight switches are a chip grid, each with ⓘ and the time it last ran (⚠ = error).
+  - **Chiến bị toàn diện**: progress bars with chest milestones (✓ claimed, ! reached but not claimed) for the current slot and today's medals.
+  - **Chia sẻ lên nhóm**: the selected rooms are listed at the top; new switch *Điều kiện giống Cướp xe tải* reuses the power / orange-shard / server conditions of *Cướp xe tải*.
+- History lives in `ui_state.json` next to `config.json` (display only).
+
 ## [3.30.0] — 2026-12-29
 
 ### Added
