@@ -1,24 +1,26 @@
 # AutoLastZ Releases
 
-Manifest phiên bản + changelog công khai của **AutoLastZ** (bot cho bản PC *Last Z: Survival Shooter*). App đọc repo này
-lúc mở để báo *Có bản mới* và tự tải / cài bộ cài; bộ cài là asset của GitHub Release tương ứng.
+Public version manifest and changelog for **AutoLastZ**, a bot for the PC client of *Last Z: Survival Shooter*. The app
+reads this repo on start-up to show *New version available* and to download and install the update; each installer is
+an asset of the matching GitHub Release.
 
-## Có gì ở đây
+## Contents
 
-| File | Mục đích |
+| File | Purpose |
 |---|---|
-| [`versions.json`](versions.json) | Máy đọc: bản mới nhất, bản tối thiểu còn hỗ trợ, link tải, SHA-256, kích thước, link changelog. App tải file này qua `https://raw.githubusercontent.com/0xphuong/autolastz-releases/main/versions.json`. |
-| [`CHANGELOG.md`](CHANGELOG.md) | Bản sao changelog của ứng dụng (Keep a Changelog, tiếng Việt). |
-| [Releases](https://github.com/0xphuong/autolastz-releases/releases) | Bộ cài `AutoLastZ-Setup-<version>.exe` (Inno Setup, cài cho từng người dùng, không cần quyền admin). |
-| [`publish.sh`](publish.sh) | Script phát hành: tạo GitHub Release kèm bộ cài, rồi cập nhật `versions.json` + `CHANGELOG.md`. |
+| [`versions.json`](versions.json) | Machine-readable: latest version, minimum supported version, download link, SHA-256, size, changelog link. The app fetches it from `https://raw.githubusercontent.com/0xphuong/autolastz-releases/main/versions.json`. |
+| [`CHANGELOG.md`](CHANGELOG.md) | Mirror of the app's changelog (Keep a Changelog format). |
+| [Releases](https://github.com/0xphuong/autolastz-releases/releases) | Installers `AutoLastZ-Setup-<version>.exe` (Inno Setup, per-user install, no admin rights needed). |
+| [`publish.sh`](publish.sh) | Release script: creates the GitHub Release with the installer, then updates `versions.json` + `CHANGELOG.md`. |
 
-## Tải và cài
+## Download and install
 
-Tải bộ cài mới nhất ở trang [Releases](https://github.com/0xphuong/autolastz-releases/releases/latest), chạy
-`AutoLastZ-Setup-<version>.exe`. Cài đè lên bản cũ được; `config.json` của bạn được giữ nguyên.
+Download the latest installer from [Releases](https://github.com/0xphuong/autolastz-releases/releases/latest) and run
+`AutoLastZ-Setup-<version>.exe`. Installing over an older version is fine; your `config.json` is kept.
 
-Đang dùng AutoLastZ ≥ 2.10.0: app tự báo bản mới ở dòng vàng cạnh trạng thái — bấm vào là tải và cài (app tự đóng rồi
-mở lại). Hoặc bấm *Kiểm tra cập nhật* trong phần Công cụ. Dòng lệnh: `AutoLastZ.exe update --download`.
+On AutoLastZ 2.10.0 or later the app announces new versions by itself — click the notice to download and install (the
+app closes and reopens). You can also use *Check for updates* in the app, or the command line:
+`AutoLastZ.exe update --download`.
 
 ## `versions.json`
 
@@ -39,17 +41,18 @@ mở lại). Hoặc bấm *Kiểm tra cập nhật* trong phần Công cụ. Dò
 }
 ```
 
-- `latest` > bản đang dùng → app báo có bản mới. `minimum` > bản đang dùng → báo thêm "bản đang dùng không còn được hỗ trợ".
-- App chỉ chạy bộ cài khi `sha256` và `size` khớp file tải về.
+- `latest` newer than the running version → the app offers the update. `minimum` newer than the running version → the
+  app also warns that the running version is no longer supported.
+- The app only runs the installer when the downloaded file matches `sha256` and `size`.
 
-## Phát hành bản mới (người bảo trì)
+## Publishing a new version (maintainers)
 
-Trên máy đã đăng nhập `gh` bằng tài khoản `0xphuong`, sau khi `build\build.ps1` của repo ứng dụng tạo xong
+On a machine where `gh` is logged in as `0xphuong`, after the app repo's `build\build.ps1` has produced
 `dist\AutoLastZ-Setup-<version>.exe`:
 
 ```bash
 ./publish.sh 2.10.0 /path/to/AutoLastZ-Setup-2.10.0.exe
 ```
 
-Script tạo Release `v2.10.0` kèm bộ cài **trước**, rồi mới ghi `versions.json` / `CHANGELOG.md` và push — app không bao
-giờ thấy link tải trước khi file tồn tại.
+The script creates Release `v2.10.0` with the installer **first**, and only then writes `versions.json` /
+`CHANGELOG.md` and pushes — so the app never sees a download link before the file exists.

@@ -1,14 +1,14 @@
 #!/usr/bin/env bash
-# Phát hành AutoLastZ: publish.sh <version> <AutoLastZ-Setup-<version>.exe> [CHANGELOG.md của app]
-# 1) GitHub Release v<version> + bộ cài  2) versions.json + CHANGELOG.md  3) commit, push.
+# Publish AutoLastZ: publish.sh <version> <AutoLastZ-Setup-<version>.exe> [app CHANGELOG.md]
+# 1) GitHub Release v<version> + installer  2) versions.json + CHANGELOG.md  3) commit, push.
 set -euo pipefail
-VER=${1:?version, vd 2.10.0}
-EXE=${2:?đường dẫn AutoLastZ-Setup-<version>.exe}
+VER=${1:?version, e.g. 2.10.0}
+EXE=${2:?path to AutoLastZ-Setup-<version>.exe}
 APP_CHANGELOG=${3:-"$(dirname "$0")/../Last Z Survival Shooter/CHANGELOG.md"}
 cd "$(dirname "$0")"
-[[ -f "$EXE" ]] || { echo "không thấy $EXE" >&2; exit 1; }
-[[ "$(basename "$EXE")" == "AutoLastZ-Setup-$VER.exe" ]] || { echo "tên file phải là AutoLastZ-Setup-$VER.exe" >&2; exit 1; }
-gh auth status >/dev/null 2>&1 || { echo "gh chưa đăng nhập (gh auth login)" >&2; exit 1; }
+[[ -f "$EXE" ]] || { echo "file not found: $EXE" >&2; exit 1; }
+[[ "$(basename "$EXE")" == "AutoLastZ-Setup-$VER.exe" ]] || { echo "file name must be AutoLastZ-Setup-$VER.exe" >&2; exit 1; }
+gh auth status >/dev/null 2>&1 || { echo "gh is not logged in (gh auth login)" >&2; exit 1; }
 
 SHA=$(shasum -a 256 "$EXE" | cut -d' ' -f1)
 SIZE=$(stat -f%z "$EXE" 2>/dev/null || stat -c%s "$EXE")
@@ -17,11 +17,11 @@ REPO=0xphuong/autolastz-releases
 URL="https://github.com/$REPO/releases/download/v$VER/AutoLastZ-Setup-$VER.exe"
 ANCHOR="$(echo "$VER" | tr -d .)--$DATE"
 
-# Trích phần ghi chú của bản này từ changelog app (từ "## [VER]" tới trước "## [" kế tiếp).
+# Extract this version's notes from the app changelog (from "## [VER]" up to the next "## [").
 NOTES=$(awk -v v="## [$VER]" 'index($0,v)==1{p=1;next} p&&/^## \[/{exit} p' "$APP_CHANGELOG")
-[[ -n "$NOTES" ]] || { echo "không thấy mục [$VER] trong $APP_CHANGELOG" >&2; exit 1; }
+[[ -n "$NOTES" ]] || { echo "no [$VER] section in $APP_CHANGELOG" >&2; exit 1; }
 
-echo "== Release v$VER ($SIZE byte, sha256 $SHA)"
+echo "== Release v$VER ($SIZE bytes, sha256 $SHA)"
 if gh release view "v$VER" -R "$REPO" >/dev/null 2>&1; then
   gh release upload "v$VER" "$EXE" -R "$REPO" --clobber
 else
@@ -41,11 +41,11 @@ PY
 
 echo "== CHANGELOG.md"
 {
-  printf '# Changelog — AutoLastZ\n\nBản sao changelog của ứng dụng AutoLastZ (bot cho bản PC *Last Z: Survival Shooter*). Bộ cài từng bản ở\n[Releases](https://github.com/0xphuong/autolastz-releases/releases); app đọc [`versions.json`](versions.json) để tự cập nhật.\n\n'
+  printf '# Changelog — AutoLastZ\n\nMirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each\nversion are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.\n\n'
   awk 'f{print} /^## \[/{if(!f){f=1;print}}' "$APP_CHANGELOG"
 } > CHANGELOG.md
 
 git add versions.json CHANGELOG.md
 git commit -m "feat: AutoLastZ v$VER" >/dev/null
 git push origin main
-echo "== Xong: $URL"
+echo "== Done: $URL"
