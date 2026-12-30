@@ -3,6 +3,11 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.32.4] — 2026-12-30
+
+### Fixed
+- The ⚠ error mark on the *Săn Kho Báu* card showed after every Start: the *Bàn tay vàng (gỡ lỗi)* info line written when the agent attaches contains the word "lỗi" and was counted as an error. "gỡ lỗi" (debug) lines are no longer treated as errors.
+
 ## [3.32.3] — 2026-12-30
 
 ### Changed
