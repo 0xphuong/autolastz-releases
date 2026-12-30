@@ -3,6 +3,11 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.33.0] — 2026-12-30
+
+### Added
+- **Huấn luyện** card (group *Phát triển*, license *Xây dựng*, game commands only — the Frida agent attaches when the card is on). Every minute it reads the three barracks: finished training is collected, and an idle barracks trains the highest unlocked soldier level, as many as one batch allows. Training always comes first; only when a barracks cannot train (no room, not enough resources…) does it use *Tăng Hạng* to upgrade the lowest upgradable soldiers to the top level (switch *Tăng hạng khi không luyện được*, default on). Never uses *Hoàn thành ngay*, diamonds or speed-up items: while it presses the button only `army.add` without gold / items and `soldier.up` with `isGold = false` are let through, and any confirm or purchase window the game tries to open counts as "cannot". A barracks that can do neither is retried after 15 minutes.
+
 ## [3.32.4] — 2026-12-30
 
 ### Fixed
