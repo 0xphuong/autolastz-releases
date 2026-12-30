@@ -3,6 +3,11 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.32.1] — 2026-12-30
+
+### Fixed
+- *Chia sẻ lên nhóm* counted its daily limit by the PC calendar day (reset at midnight) instead of the game day (reset at 09:00 Vietnam time). Shares made before 09:00 were counted for the new game day, so the bot reported the limit as reached and shared nothing. The *Cướp treo thưởng* daily count and the "today" figures on the detail pages now use the game day too.
+
 ## [3.32.0] — 2026-12-30
 
 ### Added
