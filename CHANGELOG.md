@@ -3,6 +3,17 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.32.0] — 2026-12-30
+
+### Added
+- **Apply changes without stopping:** when a setting is changed while the bot runs, a bar at the bottom says the change is not applied yet, with a *Chạy lại ngay* button (stop, wait until stopped, start again).
+- **Feature errors on the cards:** a feature whose last run logged an error shows a small ⚠ with the time on its card, and its detail page shows the error line with a link to the log. Cleared on Start.
+- **Server chips:** server lists (Cướp treo thưởng, Cướp xe tải, Chia sẻ lên nhóm) are chips — type `549` or `540-555`, press Enter, remove with ×; the total number of servers is shown next to them.
+- **Treasure history on the overview:** the *Kho báu* tile also shows wins over the last 7 days and opens the treasure history when clicked.
+
+### Fixed
+- Zombie Công Thành (season 4: *Huyết Tộc Tập Kích*): before the siege starts the game only fills the time the R4 picked (`readyTime`); the start / end fields stay 0 until the zombies arrive. The bot now uses that time, so squads are recalled `recall_min` minutes **before** the siege instead of only once it has started (end time estimated at +105 min until the game sends it). Measured on a season-4 account on 30/12.
+
 ## [3.31.1] — 2026-12-30
 
 ### Fixed
