@@ -3,6 +3,12 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.31.1] — 2026-12-30
+
+### Fixed
+- The game window is checked every 5 minutes and set back to 720×950 if it changed size. On 30/12 a reconnected remote-desktop session shrank the window to 720×895 while the game ran; every screen template was then off, so the bot won treasures (via *Bàn tay vàng*) but could not open alliance chat to send the thank-you.
+- Thank-you sticker: if the chosen sticker is below the bottom edge of the sticker panel, the bot swipes the panel up (up to 3 times) to find it instead of giving up.
+
 ## [3.31.0] — 2026-12-29
 
 ### Added
