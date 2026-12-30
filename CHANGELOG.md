@@ -3,6 +3,15 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.32.3] — 2026-12-30
+
+### Changed
+- **Trinh sát — alliance picker redesigned:** chosen alliances are chips at the top (× to remove, *Bỏ hết*); below, a one-row-per-alliance table with tabs *Top 100* / *Thấy trên bản đồ* / *Đã chọn*, showing rank, tag, name, power and houses seen; search box, Enter adds a typed tag; quick buttons *Bỏ qua top 5 / 10 / 20*.
+- **Quà hằng ngày runs every 6 hours from the game's 09:00 reset** (09:00 · 15:00 · 21:00 · 03:00 Vietnam time), once per slot. The finished slot is saved in `ui_state.json`, so Stop / Start does not run it again; a run cut short by a treasure or Stop is retried 10 minutes later. The *Chạy mỗi* setting is gone; the queue shows the next run time.
+
+### Fixed
+- The one-time alerts of Zombie Công Thành ("gọi mọi xe về nhà để thủ…") and Bạo Quân Zombie (boss time) were sent again after every Stop / Start, because "already sent" was only kept in memory. It is now saved in `ui_state.json`, so each siege / boss is alerted once.
+
 ## [3.32.2] — 2026-12-30
 
 ### Changed
