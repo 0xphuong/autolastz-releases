@@ -3,6 +3,12 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.32.2] — 2026-12-30
+
+### Changed
+- **Bạo Quân Zombie follows the boss time from the game.** The *Bắt đầu ngay* / *Theo lịch* modes are gone. With game commands the bot reads the boss time the game shows (on a season-4 account it is known ~2 h 20 min ahead, together with the boss tile), acts only from that time to the end, and does not look for the skull icon outside it. Squads with the *Vào tổ đội* role join allies' rallies as soon as the boss is up, even without the skull icon. One Telegram / Zalo alert with the boss time per boss (new switch on the detail page). Without game commands it still runs while the skull icon is shown.
+- Zombie Công Thành / *Huyết Tộc Tập Kích*: the detail page says it follows the time from the game.
+
 ## [3.32.1] — 2026-12-30
 
 ### Fixed
