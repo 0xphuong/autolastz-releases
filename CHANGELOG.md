@@ -3,6 +3,11 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.33.1] — 2026-12-31
+
+### Added
+- **Radar — hold rewards on chosen days** (`radar.hold_days`, default Thursday and Sunday, by game day — it changes at 09:00 Vietnam time): the bot still does radar tasks but does not press *Nhận nhanh*, so the rewards are claimed on Friday / Monday when the VS event scores radar. Day chips under *Nhận thưởng* in the Radar detail; none selected = claim every day. Applies to both the screen flow and game commands.
+
 ## [3.33.0] — 2026-12-30
 
 ### Added
