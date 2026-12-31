@@ -3,6 +3,11 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.35.0] — 2026-12-31
+
+### Added
+- **Bạo Quân Zombie — recall squads before the boss** (`events.zombie.recall_min`, default 5, 0 = off; needs game commands): from that many minutes before the boss time read from the game until the boss ends, the bot calls home the squads that have a role (*Tạo* / *Vào*; with no role set, every squad) that are out on the map — except squads already in a rally and squads digging a treasure. Each march is recalled once per check, at most 3 times per boss. During that window gathering, monsters, BOSS, radar, season treasure, TvT and the long jobs (arena, truck robbing, bounty, scouting, daily rewards) wait, and Bạo Quân is checked before every other side job, so a squad that comes home creates or joins a rally again right away. Kho Báu still has priority.
+
 ## [3.34.0] — 2026-12-31
 
 ### Added
