@@ -3,6 +3,12 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.34.0] — 2026-12-31
+
+### Added
+- **Đấu trường** (`events.arena = {enabled, daily 5}`, new card in *Việc hằng ngày*, needs *Nhiệm vụ hằng ngày* + its *Bàn tay vàng*, license `event`): plays the day's free arena challenges. Of the 5 opponents the game offers, it picks only those with lower power than your arena team, and among them the highest score. Every step is shown on screen like a player: open *Đấu Trường* → *Khiêu chiến* → the opponent's challenge button → *Chiến Đấu* → the fight plays out (~35 s, no skip) → close the result → back to the world map. Never buys extra tickets with gold. With no weaker opponent it presses *Làm mới miễn phí* once a day (only while the button is free — the game's own daily refresh count, so a Stop / Start does not refresh twice; paid refresh never), otherwise it looks again 30 min later. Logs each fight as win / loss with score and rank change.
+- **Trinh sát — alliance mode** (`combat.scout.alliance_mode` = `skip` | `only`): the alliance list is shared by two modes, picked at the top of the list card. *Không trinh sát* (default, as before) scouts every alliance except the listed ones; *Chỉ trinh sát* scouts only bases of the listed alliances (players without an alliance are skipped, and an empty list scouts nothing).
+
 ## [3.33.1] — 2026-12-31
 
 ### Added
