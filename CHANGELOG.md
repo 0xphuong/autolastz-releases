@@ -3,6 +3,12 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.35.1] — 2027-01-01
+
+### Fixed
+- Radar (game command): *Giúp Đỡ Đồng Minh* tasks pressed the ally base's *Tiếp viện* button instead of *Hỗ trợ*, closed the march popup and retried the same tasks every minute. Ally help now only uses the help button, counts a task as done only when the game marks it done, and a task that cannot be done is skipped for 30 minutes.
+- Side jobs that run only by game command (truck robbing search, bounty scan…) now watch for a new treasure while they wait, so they stop and go to the treasure at once (before, the truck search kept refreshing until it finished its round).
+
 ## [3.35.0] — 2026-12-31
 
 ### Added
