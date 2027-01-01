@@ -3,6 +3,11 @@
 Mirror of the changelog of AutoLastZ (a bot for the PC client of *Last Z: Survival Shooter*). Installers for each
 version are on [Releases](https://github.com/0xphuong/autolastz-releases/releases); the app reads [`versions.json`](versions.json) to update itself.
 
+## [3.35.2] — 2027-01-01
+
+### Fixed
+- Radar (game command): task rewards were never claimed — the game's *Nhận nhanh* command ran without error but claimed nothing. When it claims nothing, the bot now taps the *Nhận nhanh* button on the open radar screen like a player, and logs the command result and task states once for debugging.
+
 ## [3.35.1] — 2027-01-01
 
 ### Fixed
